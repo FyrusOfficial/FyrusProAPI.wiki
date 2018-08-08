@@ -4,5 +4,5 @@ You will find the latest API documentation for the Fyrus Pro crypto exchange pla
 The more features for the API will be implemented in the near future. However, changes to existing, released API endpoints and standards will be minimum if any.
 
 ### 1.  Market Data
-[Symbol Information](https://github.com/FyrusOfficial/FyrusProAPI/wiki/Symbol-Information)
+* [Symbol Information](https://github.com/FyrusOfficial/FyrusProAPI/wiki/Symbol-Information)
 
