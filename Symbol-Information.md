@@ -38,5 +38,5 @@
 | Parameter Name | Type | Description |
   | --- | --- |--- |
   | symbol | String | Trading pair |
-  | price | int | Latest price to 2 decimal places |
-  | baseVolume | int | Latest 24h volume to 2 decimal places |
+  | price | String | Latest price to 2 decimal places |
+  | baseVolume | String | Latest 24h volume to 2 decimal places |
